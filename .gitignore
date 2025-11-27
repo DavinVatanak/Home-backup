@@ -1,0 +1,9 @@
+# Ignore everything by default
+*
+
+# Allow specific folders (whitelist)
+!class_activity*/
+!Desktop/
+!Document/
+!lab*/
+!.gitignore
